@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment variables (비밀키 제외)
+.env
+server/.env
+client/.env
+
+# SQLite database files
+server/data/*.sqlite
+server/data/*.sqlite-wal
+server/data/*.sqlite-shm
+
+# Frontend build output
+client/dist/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
